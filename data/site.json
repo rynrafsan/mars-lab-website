@@ -1,0 +1,42 @@
+{
+  "demo": true,
+  "name": "MARS Lab",
+  "fullName": "Multidisciplinary Action Research Lab",
+  "university": "Daffodil International University",
+  "department": "Department of Computer Science and Engineering",
+  "url": "",
+  "headline": "AI research that starts with data from Bangladesh",
+  "intro": "MARS Lab is a research group in the Department of Computer Science and Engineering at Daffodil International University. Teachers and students work together on farming, health, language and engineering, then publish both the papers and the data behind them.",
+  "description": "Research, datasets and publications from MARS Lab, Daffodil International University, Bangladesh.",
+  "contact": {
+    "email": "",
+    "phone": "",
+    "room": "Room 520, 5th floor, Knowledge Tower",
+    "campus": "Daffodil Smart City, Birulia, Savar, Dhaka 1216, Bangladesh",
+    "hours": "",
+    "map": "https://www.google.com/maps/search/?api=1&query=Knowledge+Tower+Daffodil+Smart+City+Birulia+Savar"
+  },
+  "social": [
+    { "label": "Facebook", "url": "" },
+    { "label": "LinkedIn", "url": "" },
+    { "label": "GitHub", "url": "" },
+    { "label": "Google Scholar", "url": "" }
+  ],
+  "universityLinks": [
+    { "label": "Daffodil International University", "url": "https://daffodilvarsity.edu.bd/" },
+    { "label": "Department of CSE", "url": "https://daffodilvarsity.edu.bd/department/cse" },
+    { "label": "Division of Research", "url": "https://research.daffodilvarsity.edu.bd/" },
+    { "label": "MARS Lab on the DIU site", "url": "https://daffodilvarsity.edu.bd/lab-facilities/cse/mars-lab-diu" }
+  ],
+  "coauthors": [
+    "University of Calgary, Canada",
+    "Australian Catholic University, Australia",
+    "Mälardalen University, Sweden",
+    "Fachhochschule Dortmund, Germany",
+    "Alliance University, India",
+    "Louisiana State University, USA",
+    "Jagannath University, Bangladesh",
+    "Chandpur Science and Technology University, Bangladesh"
+  ],
+  "citationsAsOf": "23 December 2026"
+}

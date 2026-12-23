@@ -1,0 +1,8 @@
+{
+  "name": "mars-lab-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Website for MARS Lab, Daffodil International University",
+  "scripts": { "build": "node build.js" },
+  "engines": { "node": ">=18" }
+}

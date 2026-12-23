@@ -1,0 +1,14 @@
+[
+  { "group": "Faculty", "name": "Narayan Ranjan Chakraborty", "role": "Lab coordinator", "title": "Associate Professor and Associate Head, Department of CSE",
+    "photo": "", "bio": "Works on machine learning, blockchain, social network analysis and computational social science, with a focus on crisis management and healthcare.",
+    "links": [ { "label": "DIU profile", "url": "https://research.daffodilvarsity.edu.bd/researchers/cse/narayan-ranjan-chakraborty" } ], "check": "Role to confirm" },
+  { "group": "Faculty", "name": "Shah Md Tanvir Siddiquee", "role": "Lab contact on the DIU website", "title": "Assistant Professor, Department of CSE",
+    "photo": "", "bio": "Co-author on the lab's fish, anaemia, potato pest, leukaemia, guava and eggplant papers.",
+    "links": [ { "label": "DIU lab page", "url": "https://daffodilvarsity.edu.bd/lab-facilities/cse/mars-lab-diu" } ], "check": "Role to confirm" },
+  { "group": "Faculty", "name": "Mayen Uddin Mojumdar", "role": "Researcher", "title": "Assistant Professor, Department of CSE",
+    "photo": "", "bio": "Works on deep learning, machine learning, computer vision and data science. Co-author on most of the lab's dataset papers.",
+    "links": [ { "label": "Google Scholar", "url": "https://scholar.google.com/citations?user=miyXYhIAAAAJ&hl=en" } ], "check": "Role to confirm" },
+  { "group": "Research assistants", "pending": true, "name": "Name", "role": "Research assistant", "title": "Batch, topic and supervisor", "photo": "", "bio": "", "links": [] },
+  { "group": "Students", "pending": true, "name": "Name", "role": "Final-year project student", "title": "Project title and supervisor", "photo": "", "bio": "", "links": [] },
+  { "group": "Alumni", "pending": true, "name": "Name", "role": "Years in the lab", "title": "Where they are now: job, master's or PhD", "photo": "", "bio": "", "links": [] }
+]

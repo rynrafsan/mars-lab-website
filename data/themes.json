@@ -1,0 +1,57 @@
+[
+  {
+    "id": "crops",
+    "name": "Farming and nature",
+    "short": "Spotting leaf disease and fish species from a phone photo.",
+    "text": "Most of the lab's datasets come from here. Teams photograph leaves, fruit, flowers and fish, sort them by disease or species, and train models that can tell them apart. The work also covers potato pests, rice leaf disease and a sensor-based hydroponic system that recommends crops.",
+    "picks": [
+      "10.1016/j.atech.2024.100472",
+      "10.3390/technologies12110214",
+      "10.1109/access.2024.3488730"
+    ]
+  },
+  {
+    "id": "health",
+    "name": "Health",
+    "short": "Reading scans, blood tests and health records.",
+    "text": "The lab builds models that classify brain tumours from MRI, find malaria in blood cells and identify leukaemia, and it checks how those models reach an answer. Other papers use Bangladeshi health data to study dengue seasons, anaemia, childbirth and mental health.",
+    "picks": [
+      "10.1186/s13040-026-00619-0",
+      "10.1186/s40708-026-00325-x",
+      "10.1186/s12879-026-13573-3"
+    ]
+  },
+  {
+    "id": "language",
+    "name": "Language",
+    "short": "Dialects and minority languages that software ignores.",
+    "text": "Most language software for Bangla only knows the standard form. The lab has published text collections for regional dialects, for Feni speech, and for Chakma, Garo and Marma, along with a method for testing how well text-cleaning tools keep the meaning.",
+    "picks": [
+      "10.1016/j.dib.2025.112200",
+      "10.1016/j.dib.2025.111745",
+      "10.48550/arxiv.2511.20409"
+    ]
+  },
+  {
+    "id": "fluids",
+    "name": "Fluid flow and heat",
+    "short": "The mathematics of how fluids move and carry heat.",
+    "text": "This group models how fluids flow and carry heat near moving, porous or magnetised surfaces. Several papers train neural networks to predict what the equations would give.",
+    "picks": [
+      "10.1016/j.ijft.2025.101542",
+      "10.1016/j.molliq.2026.129418",
+      "10.1016/j.tsep.2024.103056"
+    ]
+  },
+  {
+    "id": "systems",
+    "name": "Systems and society",
+    "short": "Number plates, storage, emissions and classrooms.",
+    "text": "A mixed group of projects: reading Bangla number plates, decentralised file storage, predicting flight delays and carbon emissions, trustworthy AI in factories, and how computing students judge the courses they have to take.",
+    "picks": [
+      "10.1109/iccit60459.2023.10441416",
+      "10.1007/978-3-031-80154-9_9",
+      "10.48550/arxiv.2512.06529"
+    ]
+  }
+]

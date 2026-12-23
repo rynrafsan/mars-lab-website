@@ -1,0 +1,11 @@
+{
+  "intro": "You can work with MARS Lab as a student, a teacher or an outside partner. Here is what each route could look like.",
+  "routes": [
+    { "who": "Final-year students", "what": "Do your final-year project with a supervisor from the lab.", "bring": "Your batch and section, a topic you care about, and any code or coursework you want to show." },
+    { "who": "Research assistants", "what": "Collect data, train models and write papers with a team.", "bring": "Your CV, your GitHub link, and the hours you can give each week." },
+    { "who": "Teachers from other departments", "what": "Bring a problem from your field. The lab helps with data and modelling.", "bring": "The problem, who it affects, and what data exists." },
+    { "who": "Hospitals, farms and companies", "what": "Share a real problem or data, and test what the lab builds.", "bring": "A contact person and a short description of the problem." }
+  ],
+  "steps": ["Read a few of the lab's papers and pick a theme.", "Write to the lab with the details listed above.", "Meet a supervisor and agree on a topic.", "Start with a small task before joining a project."],
+  "formUrl": ""
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "date": "2026-12",
+    "kind": "Paper",
+    "title": "TriG-Net published in BioData Mining",
+    "text": "A model that outlines gliomas on brain scans, then predicts a treatment marker and how long patients survive.",
+    "url": "https://doi.org/10.1186/s13040-026-00619-0"
+  },
+  {
+    "date": "2026-08-25",
+    "kind": "Preprint",
+    "title": "Malaria cell classification with five simple features",
+    "text": "EMFE reaches 94.6% accuracy on blood cell images without a deep network, in work with colleagues in Australia, India and Canada.",
+    "url": "https://arxiv.org/abs/2608.24793"
+  },
+  {
+    "date": "2026-07-26",
+    "kind": "Paper",
+    "title": "CAE-BrainNet published in Brain Informatics",
+    "text": "Three networks vote on the type of brain tumour in an MRI scan, and the model shows which part of the image it used.",
+    "url": "https://doi.org/10.1186/s40708-026-00325-x"
+  },
+  {
+    "date": "2026-05-20",
+    "kind": "Paper",
+    "title": "Dengue seasons in Dhaka, modelled",
+    "text": "Five years of daily case counts used to project when the city's high season begins.",
+    "url": "https://doi.org/10.1186/s12879-026-13573-3"
+  },
+  {
+    "date": "2026-04-22",
+    "kind": "Dataset",
+    "title": "FishNet, a photo dataset of freshwater fish",
+    "text": "Seven species from the ponds, rivers and markets of Netrokona and Bogura.",
+    "url": "https://doi.org/10.1016/j.dib.2026.112799"
+  },
+  {
+    "pending": true,
+    "date": "",
+    "kind": "Event",
+    "title": "Workshop, seminar or visit",
+    "text": "Send a photo, the date, who spoke and one sentence on what happened.",
+    "url": ""
+  },
+  {
+    "pending": true,
+    "date": "",
+    "kind": "Award",
+    "title": "Award, grant or scholarship",
+    "text": "Send the name of the person, the award and a link or certificate.",
+    "url": ""
+  }
+]
